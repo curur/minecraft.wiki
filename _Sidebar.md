@@ -1,2 +1,2 @@
 minecraft
-* minecraft java edition
+* [minecraft java edition](https://github.com/curur)
